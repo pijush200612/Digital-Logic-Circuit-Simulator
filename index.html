@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Logic Circuit Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Logic Circuit Simulator</h1>
+        
+        <div class="control-panel">
+            <label for="gate">Select Circuit: </label>
+            <select id="gate">
+                <optgroup label="Basic Gates">
+                    <option value="AND">AND Gate</option>
+                    <option value="OR">OR Gate</option>
+                    <option value="NOT">NOT Gate</option>
+                    <option value="NAND">NAND Gate</option>
+                    <option value="NOR">NOR Gate</option>
+                    <option value="XOR">XOR Gate</option>
+                    <option value="XNOR">XNOR Gate</option>
+                </optgroup>
+                <optgroup label="Combinational Circuits">
+                    <option value="HALF_ADDER">Half-Adder</option>
+                    <option value="FULL_ADDER">Full-Adder</option>
+                    <option value="MUX_2X1">2-to-1 Multiplexer</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div class="circuit-board">
+            <div class="inputs">
+                <div class="input-group" id="groupA">
+                    <label id="labelA">Input A</label>
+                    <button id="btnA" class="toggle-btn" data-state="0">0</button>
+                </div>
+                <div class="input-group" id="groupB">
+                    <label id="labelB">Input B</label>
+                    <button id="btnB" class="toggle-btn" data-state="0">0</button>
+                </div>
+                <div class="input-group" id="groupC" style="display: none;">
+                    <label id="labelC">Input C</label>
+                    <button id="btnC" class="toggle-btn" data-state="0">0</button>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="output-section">
+                <div class="output-container" id="outputContainer1">
+                    <label id="labelOut1">Output</label>
+                    <div id="outputDisplay" class="output-bulb off">0</div>
+                </div>
+                
+                <div class="output-container" id="outputContainer2" style="display: none;">
+                    <label id="labelOut2">Carry</label>
+                    <div id="carryDisplay" class="output-bulb off">0</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
